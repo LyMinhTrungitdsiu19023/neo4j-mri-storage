@@ -1,0 +1,31 @@
+{
+  "patient_count": 515,
+  "studies_per_patient": {
+    "avg": 1.083495145631068,
+    "min": 1,
+    "max": 3
+  },
+  "sequences_per_study": {
+    "avg": 6.74014336917563,
+    "min": 1,
+    "max": 21
+  },
+  "images_per_sequence": {
+    "avg": 12.85429407072586,
+    "min": 1,
+    "max": 96
+  },
+  "node_counts": {
+    "Patient": 515,
+    "ClinicalLibrary": 558,
+    "Sequence": 3761,
+    "Image": 48345,
+    "Note": 515
+  },
+  "relationship_counts": {
+    "HAS_LIBRARY": 558,
+    "HAS_SEQUENCE": 3761,
+    "HAS_IMAGE": 48345,
+    "HAS_NOTE": 515
+  }
+}
