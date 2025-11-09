@@ -1,0 +1,37 @@
+{
+  "summary": {
+    "processed_patients": 0,
+    "total_libraries": 0,
+    "total_sequences": 0,
+    "total_images": 0,
+    "total_processing_time_seconds": 0.0031435489654541016
+  },
+  "image_conversion": {
+    "times": [],
+    "avg_time": 0,
+    "min_time": 0,
+    "max_time": 0,
+    "total_time": 0
+  },
+  "neo4j_write": {
+    "times": [],
+    "avg_time": 0,
+    "min_time": 0,
+    "max_time": 0,
+    "total_time": 0
+  },
+  "image_sizes": {
+    "original_sizes_bytes": [],
+    "encoded_sizes_bytes": [],
+    "avg_original_size_kb": 0,
+    "avg_encoded_size_kb": 0,
+    "total_original_size_mb": 0,
+    "total_encoded_size_mb": 0,
+    "avg_compression_ratio": 0
+  },
+  "time_distribution": {
+    "image_conversion_seconds": 0,
+    "neo4j_write_seconds": 0,
+    "other_operations_seconds": 0.0031435489654541016
+  }
+}
