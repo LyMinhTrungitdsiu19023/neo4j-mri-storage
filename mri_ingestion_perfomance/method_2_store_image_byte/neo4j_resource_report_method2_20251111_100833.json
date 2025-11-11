@@ -1,18 +1,19 @@
 {
-  "timestamp": "2025-11-10T00:09:10.431700",
+  "Note": "Report with inserting 10000 images",
+  "timestamp": "2025-11-11T10:08:32.325561",
   "method": "store_image_bytes",
   "database_metrics": {
-    "db_path": "C:\\Users\\a5155733\\.Neo4jDesktop2\\Data\\dbmss\\dbms-d070643d-449a-4f01-85d6-293b008bb42f\\data\\databases\\neo4j",
-    "total_disk_usage_bytes": 65998939,
-    "total_disk_usage_formatted": "0.06 GB",
-    "index_size_bytes": 13049856,
-    "index_size_formatted": "12.45 MB"
+    "db_path": "C:\\Users\\a5155733\\.Neo4jDesktop2\\Data\\dbmss\\dbms-b26c5471-d51a-4409-99a4-dab3d5928fae\\data\\databases\\ima",
+    "total_disk_usage_bytes": 529997060,
+    "total_disk_usage_formatted": "0.49 GB",
+    "index_size_bytes": 8000334,
+    "index_size_formatted": "7.63 MB"
   },
   "system_metrics": {
-    "working_set_bytes": 3878912,
-    "working_set_formatted": "3.70 MB",
-    "virtual_memory_bytes": 2154496,
-    "virtual_memory_formatted": "2.05 MB",
+    "working_set_bytes": 947724288,
+    "working_set_formatted": "903.82 MB",
+    "virtual_memory_bytes": 1786560512,
+    "virtual_memory_formatted": "1703.80 MB",
     "cpu_percent": 0.0
   },
   "performance_metrics": {

@@ -1,33 +1,33 @@
 {
-  "timestamp": "2025-11-09T23:59:13.987724",
+  "timestamp": "2025-11-11T01:28:33.344928",
   "database_metrics": {
-    "total_disk_usage_bytes": 717656578,
-    "total_disk_usage_formatted": "0.67 GB",
+    "total_disk_usage_bytes": 2138432540,
+    "total_disk_usage_formatted": "1.99 GB",
     "index_size_bytes": 0,
     "index_size_formatted": "0.00 MB"
   },
   "system_metrics": {
-    "working_set_bytes": 55369728,
-    "working_set_formatted": "52.80 MB",
-    "virtual_memory_bytes": 15355904,
-    "virtual_memory_formatted": "14.64 MB",
-    "cpu_percent": 0.2
+    "working_set_bytes": 138465280,
+    "working_set_formatted": "132.05 MB",
+    "virtual_memory_bytes": 188334080,
+    "virtual_memory_formatted": "179.61 MB",
+    "cpu_percent": 0.3
   },
   "performance_metrics": {
     "steps": [
       {
         "name": "Notes Collection",
-        "duration_seconds": 0.0744166374206543,
+        "duration_seconds": 0.03667449951171875,
         "items_processed": 515
       },
       {
         "name": "Notes Loading to Neo4j",
-        "duration_seconds": 5.549361944198608,
+        "duration_seconds": 15.90799355506897,
         "items_processed": 515
       },
       {
         "name": "MRI Data Loading to Neo4j",
-        "duration_seconds": 277.5202968120575,
+        "duration_seconds": 292.155149936676,
         "items_processed": 48345,
         "patients_processed": 515,
         "studies_processed": 558,
@@ -35,20 +35,20 @@
       },
       {
         "name": "Verification Queries",
-        "duration_seconds": 2.2388837337493896
+        "duration_seconds": 1.0570995807647705
       }
     ],
     "overall": {
-      "start_time": 1762706895.734134,
-      "end_time": 1762707181.1194315,
-      "total_duration_seconds": 285.38529753685,
+      "start_time": 1762798968.188462,
+      "end_time": 1762799277.3589196,
+      "total_duration_seconds": 309.17045760154724,
       "total_patients": 515,
       "total_studies": 558,
       "total_series": 3761,
       "total_images": 48345,
       "total_notes": 515,
-      "images_per_second": 169.40256003817967,
-      "patients_per_second": 1.8045778967765547
+      "images_per_second": 156.370050279209,
+      "patients_per_second": 1.6657477690307714
     }
   }
 }
